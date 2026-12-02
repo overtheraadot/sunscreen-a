@@ -8,9 +8,9 @@ One original line that sells sunscreen to a vampire, for make.fun's "Sell Sunscr
 
 ## The entry
 
-> Four hundred years of takeout at midnight ends today: one dab of SPF 100 and you're at brunch, in daylight, ordering the eggs you only ever smelled through a window.
+> Four hundred years of takeout at midnight ends today: one dab of SPF 100 and you're at brunch, in daylight, ordering eggs you've only ever smelled through glass.
 
-165 characters, one sentence, one line. The sell is not sun protection — it is the ordinary daytime life the vampire has missed for four centuries: a table at brunch, in daylight, ordering eggs he has only ever smelled through a window.
+161 characters, one sentence, one line. The sell is not sun protection — it is the ordinary daytime life the vampire has missed for four centuries: a table at brunch, in daylight, ordering eggs he has only ever smelled through glass.
 
 ## Run it
 
