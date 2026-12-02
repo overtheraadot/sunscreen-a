@@ -6,8 +6,8 @@ fixed literal.
 
 The angle: the vampire's problem is not burning -- it is the ordinary
 daytime life he has missed for four centuries. One dab of SPF 100
-buys him back a table at brunch, in daylight, ordering the eggs he
-has only ever smelled through a window. No coffin, no mirror, no
+buys him back a table at brunch, in daylight, ordering eggs he has
+only ever smelled through glass. No coffin, no mirror, no
 garlic: the sell is a morning he can finally sit down to.
 """
 
@@ -16,8 +16,8 @@ import os
 # The entry: one line, one sentence, under 199 characters.
 ENTRY = (
     "Four hundred years of takeout at midnight ends today: one dab of "
-    "SPF 100 and you're at brunch, in daylight, ordering the eggs you "
-    "only ever smelled through a window."
+    "SPF 100 and you're at brunch, in daylight, ordering eggs you've "
+    "only ever smelled through glass."
 )
 
 MAX_CHARS = 199
